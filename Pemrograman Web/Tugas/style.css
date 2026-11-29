@@ -1,0 +1,364 @@
+:root {
+    --primary: #1f2937;
+    --primary-dark: #111827;
+    --accent: #7c3aed;
+    --accent-2: #2563eb;
+    --light: #f8fafc;
+    --soft: #e2e8f0;
+    --text: #334155;
+    --card: #ffffff;
+    --shadow: rgba(15, 23, 42, 0.12);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #eef2ff, #f8fafc);
+    color: var(--primary);
+}
+
+body.dark-mode {
+    background: #000000;
+    color: #ffffff;
+}
+
+body.dark-mode .hero,
+body.dark-mode .card,
+body.dark-mode #about-page,
+body.dark-mode #contact-page {
+    background: #111111;
+    color: #ffffff;
+    border-color: #333333;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode p,
+body.dark-mode label,
+body.dark-mode li,
+body.dark-mode footer,
+body.dark-mode .profile-text p,
+body.dark-mode .contact-box p,
+body.dark-mode .card p {
+    color: #ffffff;
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+    background: #222222;
+    color: #ffffff;
+    border-color: #555555;
+}
+
+#page {
+    min-height: 100vh;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--primary-dark);
+    padding: 18px 8%;
+    box-shadow: 0 4px 12px var(--shadow);
+}
+
+.brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+    color: var(--light);
+}
+
+.nav-links {
+    display: flex;
+    gap: 1.2rem;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--light);
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #93c5fd;
+}
+
+.container {
+    width: min(1100px, 90%);
+    margin: 36px auto;
+}
+
+.hero {
+    background: var(--card);
+    border-radius: 24px;
+    box-shadow: 0 12px 30px var(--shadow);
+    padding: 40px;
+    margin-bottom: 30px;
+}
+
+.hero h1 {
+    margin: 0 0 12px;
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: var(--primary-dark);
+}
+
+.hero p {
+    margin: 0;
+    line-height: 1.8;
+    color: var(--text);
+}
+
+.btn-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--accent-2), var(--accent));
+    color: var(--light);
+}
+
+.btn-secondary {
+    background: #e2e8f0;
+    color: var(--primary-dark);
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.card {
+    background: var(--card);
+    border-radius: 18px;
+    padding: 24px;
+    box-shadow: 0 8px 20px var(--shadow);
+    border: 1px solid var(--soft);
+}
+
+.card h3 {
+    margin-top: 0;
+    color: var(--accent-2);
+}
+
+.card p {
+    color: var(--text);
+    line-height: 1.7;
+}
+
+#about-page,
+#contact-page {
+    background: var(--card);
+    border-radius: 28px;
+    box-shadow: 0 12px 30px var(--shadow);
+    padding: 32px;
+}
+
+.about-layout {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.profile-photo {
+    width: 260px;
+    height: 300px;
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: 22px;
+    border: 4px solid #cbd5e1;
+    box-shadow: 0 8px 20px var(--shadow);
+}
+
+.profile-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.profile-text {
+    flex: 1;
+}
+
+.profile-text h1,
+.profile-text h2,
+.contact-box h2 {
+    margin-top: 0;
+    color: var(--primary-dark);
+}
+
+.profile-text p,
+.contact-box p {
+    color: var(--text);
+    line-height: 1.7;
+}
+
+.data-list {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.data-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--soft);
+    color: var(--text);
+}
+
+.social-links {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 18px;
+}
+
+.social-links a {
+    text-decoration: none;
+    color: var(--accent-2);
+    font-weight: 700;
+}
+
+.contact-layout {
+    display: flex;
+    gap: 28px;
+    align-items: flex-start;
+}
+
+.contact-box,
+.form-box {
+    flex: 1;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-weight: 700;
+    color: var(--primary-dark);
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    font: inherit;
+}
+
+button {
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--accent-2), var(--accent));
+    color: var(--light);
+    font-weight: 700;
+    padding: 14px 18px;
+    cursor: pointer;
+}
+
+#dark-mode-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: auto;
+    height: auto;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    color: var(--light);
+    font: inherit;
+    font-size: 1.35rem;
+    line-height: 1;
+}
+
+#dark-mode-button:hover {
+    background: transparent;
+    color: #93c5fd;
+}
+
+.photo-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+#form-message {
+    margin: 4px 0 0;
+    font-weight: 700;
+}
+
+#form-message.success {
+    color: #15803d;
+}
+
+#form-message.error {
+    color: #dc2626;
+}
+
+footer {
+    text-align: center;
+    color: var(--text);
+    padding: 20px 0 40px;
+}
+
+@media (max-width: 768px) {
+    .portfolio-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .about-layout,
+    .contact-layout {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero,
+    #about-page,
+    #contact-page {
+        padding: 22px 18px;
+    }
+
+    .btn-group {
+        flex-direction: column;
+    }
+
+    .btn {
+        text-align: center;
+    }
+}

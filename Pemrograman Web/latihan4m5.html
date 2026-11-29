@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <title>
+            Latihan Event Handling
+        </title>
+    </head>
+    <body>
+        <h2>Interaksi Event</h2>
+        <input type="text" id="teks" placeholder="Ketik sesuatu..."/>
+        <p id="output"></p>
+        <button id="btn">Kirim</button>
+
+        <script>
+            const teks = document.getElementById(teks);
+            const output = document.getElementById(output);
+            const btn = document.getElementById(btn);
+
+            //Event input
+            teks.addEventListener("input", ()=> {
+                output.innerText = "Sedang diketik: " + teks.value;
+            });
+
+            //Event click
+            btn.addEventListener("click", ()=> {
+                alert("Isi input: " + teks.value);
+            });
+
+            //Event mouse
+            teks.addEventListener("mouseover", ()=> 
+                (btn.style.backgroundColor = "orange")
+            );
+            btn.addEventListener("mouseout", () => (btn.style.backgroundColor = ""));
+        </script>
+    </body>
+</html>

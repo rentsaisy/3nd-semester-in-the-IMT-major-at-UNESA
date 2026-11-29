@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <title>
+            Latihan Variabel & Struktur Kontrol
+        </title>
+    </head>
+    <body>
+        <h2>Cek Nilai Mahasiswa</h2>
+        <input type="number" id="nilai" placeholder="Masukkan nilai"/>
+        <button onclick="cekNilai()">Cek</button>
+        <p id="hasil"></p>
+
+        <script>
+            function cekNilai() {
+                let skor = document.getElementById("nilai").value; //ambil input
+                let hasil = "";
+
+                if (skor >= 85) hasil = "A";
+                else if (skor >= 70) hasil = "B";
+                else if (skor >= 60) hasil = "C";
+                else if (skor >= 50) hasil = "D";
+                else hasil = "E";
+
+                document.getElementById("hasil").innerText = "Nilai hurruf: " + hasil;
+            }
+        </script>
+    </body>
+</html>

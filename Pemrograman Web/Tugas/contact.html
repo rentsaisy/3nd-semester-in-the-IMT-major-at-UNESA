@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div id="page">
+        <nav class="navbar">
+            <div class="brand">CONTACT</div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <button type="button" id="dark-mode-button" aria-label="Enable dark mode" title="Enable dark mode">☾</button>
+            </div>
+        </nav>
+
+        <main class="container">
+            <section id="contact-page">
+                <div class="contact-layout">
+                    <div class="contact-box">
+                        <h2>Contact Me</h2>
+                        <p>
+                            I am open to collaboration, discussion, or partnership opportunities in technology and digital development.
+                        </p>
+                        <p>Email: currentsaisyah@gmail.com</p>
+                        <p>Instagram: @currents.aisy</p>
+                    </div>
+
+                    <div class="form-box">
+                        <form id="contact-form">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your name">
+
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email">
+
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Write your message"></textarea>
+
+                            <button type="submit">Send Message</button>
+                            <p id="form-message" role="status" aria-live="polite"></p>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            © 2026 by Aisyah Currents
+        </footer>
+    </div>
+</body>
+</html>

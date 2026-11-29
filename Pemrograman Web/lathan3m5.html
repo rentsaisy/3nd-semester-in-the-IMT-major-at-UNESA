@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <title>
+            Latihan Manipulasi DOM
+        </title>
+    </head>
+    <body>
+        <h2 id="judul">UNESA</h2>
+        <img id="gambar" src="https://unesa.ac.id/assets/images/logo.png"/>
+        <br/><br/>
+        <button onclick="ubahKonten()">Ubah Konten</button>
+
+        <script>
+            function ubahKonten() {
+                document.getElementById("judul").innerText = "Manajemen Informatika";
+                document.getElementById("judul").style.color = "blue"; // ubah warna
+                document.getElementById("gambar").setAttribute("src", "https://produk-mi.unesa.ac.id/assets/images/mi-unesa.png"); //ganti gambar
+            }
+        </script>
+    </body>
+</html>

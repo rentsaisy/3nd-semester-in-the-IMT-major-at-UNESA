@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <title>
+            Latihan Fungsi & Array
+        </title>
+    </head>
+    <body>
+        <h2>Daftar Mahasiswa</h2>
+        <input type="text" id="nama" placeholder="Masukkan nama"/>
+        <button onclick="tambahNama()">Tambah</button>
+        <ul id="daftar"></ul>
+
+        <script>
+            let mahasiswa = []; // array kosong
+
+            function tambahNama() {
+                let input = document.getElementById("nama").value; 
+                if (input !==""){
+                    mahasiswa.push(input); //tambah nama ke array
+                    document.getElementById("nama").value="";
+                    tampilkan()                    
+                }
+            }
+
+            function tampilkan() {
+                let daftar = document.getElementById("daftar");
+                daftar.innerHTML = ""; // reset isi list 
+                for (let m of mahasiswa) {
+                    // loop array
+                    let li=document.createElement("li");
+                    li.innerText = m;
+                    daftar.appendChild(li);                  
+                }
+            }
+        </script>
+    </body>
+</html>
