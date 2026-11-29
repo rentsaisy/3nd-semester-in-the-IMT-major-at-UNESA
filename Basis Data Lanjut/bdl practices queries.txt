@@ -1,0 +1,80 @@
+1. SELECT p.nama_produk, k.nama_kategori, p.harga_jual
+FROM produk p 
+JOIN kategori k ON p.id_kategori = k.id_kategori
+WHERE k.nama_kategori = "Camilan"
+AND p.harga_jual > 8000
+ORDER BY p.harga_jual DESC; 
+
+2.SELECT t.*, k.nama
+FROM transaksi t
+JOIN karyawan k ON t.id_karyawan = k.id_karyawan
+WHERE t.metode_bayar = 'QRIS';
+
+3. SELECT t.*, p.nama
+FROM transaksi t
+LEFT JOIN pelanggan p ON t.id_pelanggan = p.id_pelanggan
+WHERE t.id_pelanggan IS NULL;
+
+4.SELECT p.nama, p.telepon
+FROM transaksi t
+RIGHT JOIN pelanggan p ON t.id_pelanggan = p.id_pelanggan
+WHERE t.id_transaksi IS NULL;
+
+5.SELECT s.nama_supplier, COUNT(p.id_produk) AS jumlah_produk
+FROM produk p
+JOIN supplier s ON p.id_supplier = s.id_supplier
+GROUP BY s.id_supplier, s.nama_supplier
+ORDER BY jumlah_produk DESC;
+
+6.SELECT p.nama_produk
+FROM produk p
+LEFT JOIN detail_transaksi d ON p.id_produk = d.id_produk
+WHERE d.id_produk IS NULL;
+
+7. SELECT k.nama, SUM(t.total_bayar) AS total_omzet
+FROM transaksi t
+JOIN karyawan k ON t.id_karyawan = k.id_karyawan
+GROUP BY k.id_karyawan, k.nama
+ORDER BY total_omzet DESC;
+
+8. SELECT p.nama,
+       COUNT(t.id_transaksi) AS jumlah_transaksi,
+       SUM(t.total_bayar) AS total_belanja
+FROM transaksi t
+JOIN pelanggan p ON t.id_pelanggan = p.id_pelanggan
+GROUP BY p.id_pelanggan, p.nama
+ORDER BY jumlah_transaksi DESC
+LIMIT 5;
+
+9. SELECT k.nama,
+       COALESCE(x.jumlah_transaksi, 0) AS jumlah_transaksi
+FROM karyawan k
+LEFT JOIN (
+    SELECT id_karyawan, COUNT(*) AS jumlah_transaksi
+    FROM transaksi
+    WHERE metode_bayar = 'Tunai'
+    GROUP BY id_karyawan
+) x ON k.id_karyawan = x.id_karyawan;
+
+10. SELECT 
+    p1.nama_produk AS produk_1,
+    p2.nama_produk AS produk_2,
+    COUNT(*) AS jumlah_dibeli_bersama
+FROM detail_transaksi d1
+JOIN detail_transaksi d2
+    ON d1.id_transaksi = d2.id_transaksi
+    AND d1.id_produk < d2.id_produk
+JOIN produk p1 ON d1.id_produk = p1.id_produk
+JOIN produk p2 ON d2.id_produk = p2.id_produk
+JOIN kategori k1 ON p1.id_kategori = k1.id_kategori
+JOIN kategori k2 ON p2.id_kategori = k2.id_kategori
+WHERE k1.nama_kategori = 'Camilan'
+  AND k2.nama_kategori = 'Camilan'
+GROUP BY p1.id_produk, p1.nama_produk, p2.id_produk, p2.nama_produk
+ORDER BY jumlah_dibeli_bersama DESC;
+
+11.SELECT nama, telepon AS kontak
+FROM pelanggan
+UNION
+SELECT nama_supplier, kontak
+FROM supplier;
