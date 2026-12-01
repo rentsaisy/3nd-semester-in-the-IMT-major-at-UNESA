@@ -3,7 +3,7 @@
 Use the following structure for your report. Replace all bracketed instructions with your own information and actual screenshots/results.
 
 ## 1. Title
-**Authentication, Authorization, Session, and Role-Based Access Control (RBAC) Using PHP and MySQL**
+Authentication, Authorization, Session, and Role-Based Access Control (RBAC) Using PHP and MySQL
 
 Include your name, student ID, class, course, lecturer, and submission date.
 
