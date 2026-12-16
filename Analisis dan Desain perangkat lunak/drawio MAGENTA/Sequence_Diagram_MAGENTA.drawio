@@ -1,0 +1,173 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="Sequence Diagram MAGENTA" name="Sequence Diagram MAGENTA">
+    <mxGraphModel dx="2351" dy="1265" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="LS" parent="1" style="shape=umlLifeline;participant=umlActor;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=65;" value="" vertex="1">
+          <mxGeometry height="1000" width="40" x="90" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="TS" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;" value="Student" vertex="1">
+          <mxGeometry height="20" width="120" x="50" y="16" as="geometry" />
+        </mxCell>
+        <mxCell id="LUI" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#E8F0FE;strokeColor=#1F4E79;fontStyle=1;" value="Application Page" vertex="1">
+          <mxGeometry height="1000" width="140" x="310" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="LC" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#E8F0FE;strokeColor=#1F4E79;fontStyle=1;" value="ApplicationController" vertex="1">
+          <mxGeometry height="1000" width="140" x="580" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="LDB" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#E8F0FE;strokeColor=#1F4E79;fontStyle=1;" value="Database" vertex="1">
+          <mxGeometry height="1000" width="140" x="850" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="LCo" parent="1" style="shape=umlLifeline;participant=umlActor;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=65;" value="" vertex="1">
+          <mxGeometry height="1000" width="40" x="1170" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="TCo" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;" value="Company" vertex="1">
+          <mxGeometry height="20" width="120" x="1130" y="16" as="geometry" />
+        </mxCell>
+        <mxCell id="m1" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=block;endFill=1;" value="Pilih lowongan lalu klik Apply">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="150" as="sourcePoint" />
+            <mxPoint x="380" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m2" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=block;endFill=1;" value="checkEligibility(studentId, vacancyId)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="380" y="200" as="sourcePoint" />
+            <mxPoint x="650" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m3" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=block;endFill=1;" value="SELECT vacancy, student">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="250" as="sourcePoint" />
+            <mxPoint x="920" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m4" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=open;endFill=0;dashed=1;" value="data lowongan &amp; mahasiswa">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="920" y="300" as="sourcePoint" />
+            <mxPoint x="650" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alt1" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=40;height=22;fillColor=none;strokeColor=#333333;swimlaneFillColor=none;" value="" vertex="1">
+          <mxGeometry height="670" width="1220" x="40" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="alt1t" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=1;fontSize=11;" value="alt" vertex="1">
+          <mxGeometry height="18" width="34" x="46" y="332" as="geometry" />
+        </mxCell>
+        <mxCell id="alt1c" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="[lowongan buka dan mahasiswa layak]" vertex="1">
+          <mxGeometry height="18" width="420" x="90" y="332" as="geometry" />
+        </mxCell>
+        <mxCell id="m5" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=open;endFill=0;dashed=1;" value="tampilkan formulir lamaran">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="385" as="sourcePoint" />
+            <mxPoint x="380" y="385" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m6" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=block;endFill=1;" value="Isi formulir &amp; unggah dokumen">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="430" as="sourcePoint" />
+            <mxPoint x="380" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m7" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=block;endFill=1;" value="submitApplication(data, documents)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="380" y="475" as="sourcePoint" />
+            <mxPoint x="650" y="475" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m8" edge="1" parent="1" style="html=1;verticalAlign=bottom;align=left;labelBackgroundColor=none;endArrow=block;endFill=1;spacingLeft=0;" value="validateFieldsAndDocuments()">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="710" y="505" />
+              <mxPoint x="710" y="530" />
+            </Array>
+            <mxPoint x="650" y="505" as="sourcePoint" />
+            <mxPoint x="650" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alt2" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=40;height=22;fillColor=none;strokeColor=#333333;swimlaneFillColor=none;" value="" vertex="1">
+          <mxGeometry height="330" width="1160" x="70" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="alt2t" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=1;fontSize=11;" value="alt" vertex="1">
+          <mxGeometry height="18" width="34" x="76" y="557" as="geometry" />
+        </mxCell>
+        <mxCell id="alt2c" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="[data dan dokumen valid]" vertex="1">
+          <mxGeometry height="18" width="420" x="120" y="557" as="geometry" />
+        </mxCell>
+        <mxCell id="m9" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=block;endFill=1;" value="INSERT application (status: Submitted)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="610" as="sourcePoint" />
+            <mxPoint x="920" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m10" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=open;endFill=0;dashed=1;" value="berhasil + nomor referensi">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="920" y="650" as="sourcePoint" />
+            <mxPoint x="650" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m11" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=open;endFill=0;dashed=1;" value="konfirmasi pengiriman">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="690" as="sourcePoint" />
+            <mxPoint x="380" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m12" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=open;endFill=0;dashed=1;" value="tampilkan konfirmasi &amp; nomor referensi">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="380" y="730" as="sourcePoint" />
+            <mxPoint x="110" y="730" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m13" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=open;endFill=0;" value="notifikasi lamaran baru">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="770" as="sourcePoint" />
+            <mxPoint x="1190" y="770" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="else2" edge="1" parent="1" style="html=1;endArrow=none;dashed=1;dashPattern=8 6;strokeColor=#333333;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="70" y="795" as="sourcePoint" />
+            <mxPoint x="1230" y="795" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="else2t" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="[tidak valid]" vertex="1">
+          <mxGeometry height="18" width="420" x="80" y="797" as="geometry" />
+        </mxCell>
+        <mxCell id="m14" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=open;endFill=0;dashed=1;" value="error validasi">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="830" as="sourcePoint" />
+            <mxPoint x="380" y="830" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m15" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=open;endFill=0;dashed=1;" value="tampilkan pesan untuk perbaikan">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="380" y="865" as="sourcePoint" />
+            <mxPoint x="110" y="865" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="else1" edge="1" parent="1" style="html=1;endArrow=none;dashed=1;dashPattern=8 6;strokeColor=#333333;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="910" as="sourcePoint" />
+            <mxPoint x="1260" y="910" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="else1t" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="[tidak layak / lowongan tutup]" vertex="1">
+          <mxGeometry height="18" width="420" x="50" y="912" as="geometry" />
+        </mxCell>
+        <mxCell id="m16" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=open;endFill=0;dashed=1;" value="pesan tidak dapat melamar">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="945" as="sourcePoint" />
+            <mxPoint x="380" y="945" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m17" edge="1" parent="1" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=open;endFill=0;dashed=1;" value="tampilkan pesan">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="380" y="980" as="sourcePoint" />
+            <mxPoint x="110" y="980" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
